@@ -36,7 +36,7 @@
   },
   "homepage": "https://github.com/JamiesonRoberts/astro-cloudflare-analytics/#readme",
   "devDependencies": {
-    "astro": "^6.1.4",
+    "astro": "^7.1.1",
     "prettier": "^3.8.1",
     "prettier-plugin-astro": "^0.14.1"
   },
